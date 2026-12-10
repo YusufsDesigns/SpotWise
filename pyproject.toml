@@ -1,0 +1,22 @@
+[project]
+name = "spot-wise"
+version = "0.1.0"
+description = "A terminal app for finding places to go in Abuja"
+readme = "README.md"
+authors = [
+    { name = "Yusuf Lawal", email = "yusuf.olaoluwalawal@outlook.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+spot-wise = "spot_wise.main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
