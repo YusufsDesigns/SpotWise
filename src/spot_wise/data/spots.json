@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Gusto Abuja",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "Adetokunbo Ademola Crescent",
+    "description": "Japanese, Mediterranean & Rooftop"
+  },
+  {
+    "name": "Zaya & Ryan's Lounge",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "Adetokunbo Ademola Crescent",
+    "description": "Multi-zone Sports Lounge & Rooftop"
+  },
+  {
+    "name": "Bills Restaurant",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "Adetokunbo Ademola Crescent",
+    "description": "24-Hour Dining & Rooftop Lounge"
+  },
+  {
+    "name": "Marks At The Park",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "Adetokunbo Ademola Crescent",
+    "description": "Pan-Asian, Sushi & Fine Dining"
+  },
+  {
+    "name": "Tulip Bistro",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "141 Adetokunbo Ademola Crescent",
+    "description": "High-volume Casual Bistro & Dining"
+  },
+  {
+    "name": "Puzzo's Restaurant",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "170 Adetokunbo Ademola Crescent",
+    "description": "Continental & Casual Dining"
+  },
+  {
+    "name": "Ocean Basket Abuja",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "115 Adetokunbo Ademola Crescent",
+    "description": "Seafood & Mediterranean Platters"
+  },
+  {
+    "name": "Kapadoccia Abuja",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "Kinda Street",
+    "description": "Cave-themed Dining & Platters"
+  },
+  {
+    "name": "Tar Tar",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "Sorotona Close",
+    "description": "Garden Restaurant (Afro-Asian Fusion)"
+  },
+  {
+    "name": "Rodo",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "11 Dakala Street",
+    "description": "Modern African Contemporary Dining"
+  },
+  {
+    "name": "Vibe by Ann's",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "23 Atbara Street (Off Cairo Crescent)",
+    "description": "Dining, Lounge & Nightlife Hub"
+  },
+  {
+    "name": "Jevinik Restaurant",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "494 Bangui Street",
+    "description": "Iconic Traditional Nigerian Dishes"
+  },
+  {
+    "name": "Village Chief Restaurant",
+    "category": "restaurant",
+    "zone": "Wuse 2",
+    "location": "2 Matambella Garden (Opp. Rockview)",
+    "description": "Local Delicacies (Abacha, Isi-Ewu, Palm Wine)"
+  },
+  {
+    "name": "City View Restaurant",
+    "category": "restaurant",
+    "zone": "Wuse Zone 4",
+    "location": "7 Cape Town Street",
+    "description": "Lebanese Grill, Shawarma & Rooftop"
+  },
+  {
+    "name": "Gopro Restaurant & Fish Shop",
+    "category": "restaurant",
+    "zone": "Wuse Zone 3",
+    "location": "67 Abidjan Street",
+    "description": "Calabar Delicacies & Fresh Grilled Fish"
+  },
+  {
+    "name": "Grillzhut by Derda Garden",
+    "category": "restaurant",
+    "zone": "Wuse Zone 5",
+    "location": "10-12 Senanga Street",
+    "description": "Outdoor Garden Grills & Hangouts"
+  },
+  {
+    "name": "Pink Bear",
+    "category": "cafe",
+    "zone": "Wuse 2",
+    "location": "141 Adetokunbo Ademola Crescent",
+    "description": "Pink Aesthetic Cafe & Smoothies"
+  },
+  {
+    "name": "Nosta Coffee (Branch 1 & 2)",
+    "category": "cafe",
+    "zone": "Wuse 2",
+    "location": "Adetokunbo Ademola & Atakpame St",
+    "description": "Specialty Coffee & Modern Pastries"
+  },
+  {
+    "name": "Eli & Lulu's Cafe",
+    "category": "cafe",
+    "zone": "Wuse 2",
+    "location": "Habo Mall, Adetokunbo Ademola Cres",
+    "description": "Breakfast Buffet, Boba & Workspace"
+  },
+  {
+    "name": "Salamander Cafe",
+    "category": "cafe",
+    "zone": "Wuse 2",
+    "location": "15b Parakou Street",
+    "description": "Literary Cafe, Coffee & Brunch"
+  },
+  {
+    "name": "Mar's Cafe",
+    "category": "cafe",
+    "zone": "Wuse 2",
+    "location": "29 Kampala Street",
+    "description": "Artisanal Coffee & Chill Brunch"
+  },
+  {
+    "name": "Och Dessert Bar",
+    "category": "cafe",
+    "zone": "Wuse 2",
+    "location": "27 Alexandria Crescent",
+    "description": "Cheesecakes, Chunky Cookies & Lattes"
+  },
+  {
+    "name": "Café Kambil",
+    "category": "cafe",
+    "zone": "Wuse 2",
+    "location": "Wuse 2 Central Axis",
+    "description": "Botanical Cafe with On-site Flower Shop"
+  },
+  {
+    "name": "Ayce Gelato",
+    "category": "cafe",
+    "zone": "Wuse 2",
+    "location": "Wuse 2 Commercial Zone",
+    "description": "Handcrafted Local Gelato & Ice Cream"
+  },
+  {
+    "name": "Tutti Frutti Abuja",
+    "category": "cafe",
+    "zone": "Wuse 2",
+    "location": "Fashion Mall, 112 Aminu Kano Cres",
+    "description": "Frozen Yogurt & Sweet Treats"
+  },
+  {
+    "name": "BeColes Parfait",
+    "category": "cafe",
+    "zone": "Wuse Zone 4",
+    "location": "Wuse Zone 4 Axis",
+    "description": "Fruit Parfaits & Healthy Smoothies"
+  },
+  {
+    "name": "Trukadero by CityBowl",
+    "category": "activity",
+    "zone": "Wuse 2",
+    "location": "131b Adetokunbo Ademola Crescent",
+    "description": "10-Pin Bowling, Video Arcade & Pool"
+  },
+  {
+    "name": "The Game Room",
+    "category": "activity",
+    "zone": "Wuse 2",
+    "location": "Elegante Mall, Adetokunbo Ademola",
+    "description": "Modern Video Arcade & Group Gaming"
+  },
+  {
+    "name": "Farm City Game Arena",
+    "category": "activity",
+    "zone": "Wuse 2",
+    "location": "Kashim Ibrahim Way",
+    "description": "Bowling Lanes, VR Racing & Arcade Tokens"
+  },
+  {
+    "name": "City Park Abuja",
+    "category": "activity",
+    "zone": "Wuse 2",
+    "location": "Ahmadu Bello Way / Cairo Crescent",
+    "description": "Open-air Park, Walkways & Food Spots"
+  },
+  {
+    "name": "Valor Game Café",
+    "category": "activity",
+    "zone": "Wuse 2 (City Park)",
+    "location": "Inside City Park, Ahmadu Bello Way",
+    "description": "Console & Board Game Cafe inside Park"
+  },
+  {
+    "name": "Bush Riders Go-Karting",
+    "category": "activity",
+    "zone": "Riverplate Park",
+    "location": "Plot 174 Kur Mohammed Avenue",
+    "description": "Outdoor Go-Kart Racing Track"
+  },
+  {
+    "name": "Axes & Roses",
+    "category": "activity",
+    "zone": "Riverplate Edge",
+    "location": "70 Kur Mohammed Avenue",
+    "description": "Target & Axe Throwing Group Games"
+  },
+  {
+    "name": "Shooters Paintball Arena",
+    "category": "activity",
+    "zone": "Wuse Zone 1",
+    "location": "Zone 1 Garden Field",
+    "description": "Tactical Outdoor Paintball Field"
+  },
+  {
+    "name": "Wakanda Paintball Arena",
+    "category": "activity",
+    "zone": "Wuse Zone 5",
+    "location": "40 Accra Street (Unique World Garden)",
+    "description": "Outdoor Paintball Field & Hangout"
+  },
+  {
+    "name": "Panorama Recreational Park",
+    "category": "activity",
+    "zone": "Wuse Zone 3",
+    "location": "Al-Fayyium Street",
+    "description": "Open-air Recreational Lawns & Benches"
+  },
+  {
+    "name": "Turf Arena Sports Center",
+    "category": "sports",
+    "zone": "Riverplate Park",
+    "location": "Sani Abacha Way (Inside Riverplate Park)",
+    "description": "5-a-side / 7-a-side Football Astro-Turf"
+  },
+  {
+    "name": "City Park Sports Courts",
+    "category": "sports",
+    "zone": "Wuse 2",
+    "location": "Ahmadu Bello Way",
+    "description": "Outdoor Basketball & Tennis Courts"
+  },
+  {
+    "name": "Bodyline Fitness Centre",
+    "category": "sports",
+    "zone": "Wuse 2",
+    "location": "Ahmadu Bello Way",
+    "description": "Full Gym, Aerobics & Swimming Pool"
+  },
+  {
+    "name": "Zone 6 Basketball Court",
+    "category": "sports",
+    "zone": "Wuse Zone 6 / 1",
+    "location": "Wuse Zone 6 / 1 Axis",
+    "description": "Public Outdoor Basketball Court"
+  },
+  {
+    "name": "Gilali Basketball Court",
+    "category": "sports",
+    "zone": "Wuse Zone 3",
+    "location": "13576 Al-Fayyium Street",
+    "description": "Neighborhood Basketball Arena"
+  },
+  {
+    "name": "D'kings Turf",
+    "category": "sports",
+    "zone": "Wuse Zone 3",
+    "location": "13576 Al-Fayyium Street",
+    "description": "Football Astro-Turf Pitch"
+  },
+  {
+    "name": "Astro Turf Abuja",
+    "category": "sports",
+    "zone": "Wuse Zone 5",
+    "location": "Accra Street",
+    "description": "Astro Turf Football Pitch"
+  },
+  {
+    "name": "Rovingheights Bookstore",
+    "category": "library",
+    "zone": "Wuse 2",
+    "location": "CVS Plaza, Adetokunbo Ademola Crescent",
+    "description": "Independent Bookstore (Global & Local Titles)"
+  },
+  {
+    "name": "The Booksellers Limited",
+    "category": "library",
+    "zone": "Wuse 2",
+    "location": "Adetokunbo Ademola Crescent",
+    "description": "General Literature & Educational Books"
+  },
+  {
+    "name": "Essence Bookstore & Supplies",
+    "category": "library",
+    "zone": "Wuse 2",
+    "location": "Poly Plaza, Adetokunbo Ademola Crescent",
+    "description": "Books & Office Stationery Supplies"
+  },
+  {
+    "name": "Institut Français Médiathèque",
+    "category": "library",
+    "zone": "Wuse 2",
+    "location": "52 Libreville Crescent",
+    "description": "Cultural Library, French/English Media & Wi-Fi"
+  },
+  {
+    "name": "City Library",
+    "category": "library",
+    "zone": "Wuse Zone 4",
+    "location": "2 Gwani Street",
+    "description": "Public Reading Library & American Space Hub"
+  },
+  {
+    "name": "BMT Africa Garden Library",
+    "category": "library",
+    "zone": "Wuse 2",
+    "location": "Adetokunbo Ademola Crescent",
+    "description": "Outdoor Garden Reading & Quiet Study Space"
+  },
+  {
+    "name": "FCT ERC Library",
+    "category": "library",
+    "zone": "Wuse Zone 7",
+    "location": "55 Harper Street (Off Kigoma St)",
+    "description": "Educational Research Library"
+  }
+]
